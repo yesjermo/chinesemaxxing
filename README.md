@@ -1,3 +1,18 @@
+<p align="center">
+  <a href="https://yesjermo.github.io/chinesemaxxing/"><img alt="Live Site" src="https://img.shields.io/badge/%E7%B6%B2%E7%AB%99-%E6%B0%B8%E9%81%A0%E5%9C%A8%E7%B7%9A%20%E2%98%85%20LIVE-ff3399?style=for-the-badge"></a>
+  <a href="https://yesjermo.github.io/chinesemaxxing/"><img alt="Website status" src="https://img.shields.io/website?url=https%3A%2F%2Fyesjermo.github.io%2Fchinesemaxxing%2F&up_message=online&down_message=offline&label=%E7%AB%99%E9%BB%9E%E7%8B%80%E6%85%8B&style=for-the-badge"></a>
+  <a href="https://github.com/yesjermo/chinesemaxxing/actions/workflows/pages/pages-build-deployment"><img alt="GitHub Pages" src="https://github.com/yesjermo/chinesemaxxing/actions/workflows/pages/pages-build-deployment/badge.svg"></a>
+</p>
+<p align="center">
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white">
+  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
+  <img alt="Encoding" src="https://img.shields.io/badge/%E7%B7%A8%E7%A2%BC-UTF--8-6633cc?style=flat-square">
+  <img alt="Vibe" src="https://img.shields.io/badge/%E5%A5%BD%E9%81%8B-%2B888-ffcc00?style=flat-square">
+  <img alt="Last commit" src="https://img.shields.io/github/last-commit/yesjermo/chinesemaxxing?style=flat-square&label=%E6%9C%80%E5%BE%8C%E6%9B%B4%E6%96%B0">
+  <img alt="Repo size" src="https://img.shields.io/github/repo-size/yesjermo/chinesemaxxing?style=flat-square&label=%E5%A5%97%E4%BB%B6%E5%A4%A7%E5%B0%8F">
+</p>
+
  作者  站長 (網絡精神家園 ★ 永遠在線)                  看板  README
  標題  [公告] ★網絡精神家園★ 使用說明 必看!!! (≧▽≦)/
  時間  Thu Nov  5 23:59:59 2026
@@ -25,6 +40,14 @@
   各位網友大家好，早上好我的朋友 (｡･ω･｡)ﾉ♡
   網絡一線牽，珍惜這段緣。來都來了，花 30 秒看完再走嘛～
 
+
+ ╔══════════════════════════════════════╗
+ ║  零、懶得下載？直接上線看  (☆▽☆)     ║
+ ╚══════════════════════════════════════╝
+
+  ★ 網址 → https://yesjermo.github.io/chinesemaxxing/
+  ★ 免解壓、免安裝，點開就是網絡精神家園 ✓
+  ★ 記得點「♪ 播放音樂」，千禧年氣氛才完整 ♪♫
 
  ╔══════════════════════════════════════╗
  ║  壹、怎麼打開？  (｀・ω・´)          ║
